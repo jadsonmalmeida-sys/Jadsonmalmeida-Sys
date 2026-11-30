@@ -46,6 +46,7 @@ My goal is to explore how emerging technologies can contribute to more efficient
 - Git
 - GitHub
 - Visual Studio Code
+- Claude Code
 
 ### Areas of Application
 - Artificial Intelligence

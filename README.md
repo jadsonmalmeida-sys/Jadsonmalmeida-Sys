@@ -38,7 +38,20 @@ My goal is to explore how emerging technologies can contribute to more efficient
 
 ## 🛠️ Technical Skills
 
-My technical skills and tools will be progressively documented as I develop and publish new projects.
+### Programming Languages
+- Python
+- Java
+
+### Development Tools
+- Git
+- GitHub
+- Visual Studio Code
+
+### Areas of Application
+- Artificial Intelligence
+- Data Analysis
+- Software Development
+- Machine Learning (Research & Development)
 
 ## 📚 Research & Publications
 

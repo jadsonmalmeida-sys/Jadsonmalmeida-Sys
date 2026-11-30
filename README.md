@@ -75,4 +75,12 @@ Research projects and publications will be added to this section as they develop
 
 ---
 
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Jadsonmalmeida-Sys&show_icons=true&theme=tokyonight&include_all_commits=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Jadsonmalmeida-Sys&layout=compact&theme=tokyonight)
+
+---
+
 *Exploring technology, developing solutions, and contributing to innovation in public safety.*

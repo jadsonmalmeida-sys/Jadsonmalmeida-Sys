@@ -1,16 +1,55 @@
-## Hi there 👋
+# Hi, I'm Jadson Muniz de Almeida 👋
 
-<!--
-**jadsonmalmeida-sys/Jadsonmalmeida-Sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Police Officer | Artificial Intelligence | Software Development | Public Safety Innovation
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a Brazilian Civil Police Officer with a postgraduate specialization and a strong interest in technology, software development, and artificial intelligence.
+
+My goal is to explore how emerging technologies can contribute to more efficient, intelligent, and data-driven public safety solutions.
+
+---
+
+## 👨‍💻 About Me
+
+- 🇧🇷 Based in Brazil.
+- 🎓 Postgraduate specialization.
+- 👮 Professional background in Civil Police.
+- 💻 Experience and interest in software development and technology.
+- 🤖 Focused on Artificial Intelligence applied to Public Safety.
+- 🔬 Interested in scientific research, technological innovation, and applied AI.
+
+## 🎯 Areas of Interest
+
+- Artificial Intelligence and Machine Learning
+- AI Applications in Public Safety
+- Data Science and Data Analysis
+- Predictive Analytics
+- Intelligent Information Systems
+- Technology and Scientific Research
+
+## 🚀 Current Focus
+
+- Developing practical skills in Artificial Intelligence.
+- Building software development projects.
+- Exploring innovative technological solutions for public safety.
+- Developing research projects and scientific publications.
+- Building an international professional and academic portfolio.
+
+## 🛠️ Technical Skills
+
+My technical skills and tools will be progressively documented as I develop and publish new projects.
+
+## 📚 Research & Publications
+
+Interested in producing scientific research focused on Artificial Intelligence, technological innovation, and its practical applications in public safety.
+
+Research projects and publications will be added to this section as they develop.
+
+## 🌎 Connect With Me
+
+- LinkedIn: www.linkedin.com/in/jadson-muniz-de-almeida-9263933aa
+
+---
+
+*Exploring technology, developing solutions, and contributing to innovation in public safety.*

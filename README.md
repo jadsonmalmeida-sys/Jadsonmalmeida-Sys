@@ -143,9 +143,19 @@ Research papers, technical reports, and publications will be made available as t
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Jadsonmalmeida-Sys&show_icons=true&theme=tokyonight&include_all_commits=true)
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=jadsonmalmeida-sys&show_icons=true&hide_border=true"
+    alt="GitHub Statistics"
+  />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Jadsonmalmeida-Sys&layout=compact&theme=tokyonight)
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=jadsonmalmeida-sys&layout=compact&hide_border=true"
+    alt="Most Used Languages"
+  />
+</p>
 
 ---
 

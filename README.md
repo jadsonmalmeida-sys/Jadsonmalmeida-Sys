@@ -40,7 +40,7 @@ I am particularly interested in developing practical technological solutions, re
 
 My portfolio brings together research initiatives, methodological development, and software projects focused on artificial intelligence, investigative intelligence, and public safety innovation.
 
-### 1. DDIOM — Data-Driven Investigative Operating Model
+### 1. [DDIOM — Data-Driven Investigative Operating Model](https://github.com/jadsonmalmeida-sys/DDIOM)
 
 A structured, tool-agnostic operational model designed to standardize and improve investigative workflows through data-driven methods.
 
@@ -48,31 +48,31 @@ The framework addresses data intake and triage, financial and asset analysis, li
 
 **Role in the portfolio:** Central methodological initiative.
 
-### 2. Public Safety AI
+### 2. [Public Safety AI](https://github.com/jadsonmalmeida-sys/Public-Safety-AI)
 
 A research and development initiative exploring applications of artificial intelligence and emerging technologies in public safety.
 
 **Focus:** Applied AI research, investigative support, data analysis, and responsible technological innovation.
 
-### 3. Lumen
+### 3. [Lumen](https://github.com/jadsonmalmeida-sys/Lumen)
 
 A software project focused on digital intelligence, data analysis, and the extraction of relevant information from digital sources.
 
 **Focus:** Digital data intelligence and analytical capabilities.
 
-### 4. Trace
+### 4. [Trace](https://github.com/jadsonmalmeida-sys/Trace)
 
 A software project focused on anti-money laundering (AML), financial intelligence, and asset investigation.
 
 **Focus:** Financial data analysis and investigative support.
 
-### 5. Ethos
+### 5. [Ethos](https://github.com/jadsonmalmeida-sys/Ethos)
 
 A software project focused on corporate compliance, governance, and risk management.
 
 **Focus:** Responsible technology, compliance processes, and risk analysis.
 
-### 6. Research & Publications
+### 6. [Research & Publications](https://github.com/jadsonmalmeida-sys/Research-Publications)
 
 A dedicated repository for scientific research, technical studies, and publications related to artificial intelligence, public safety, and data-driven investigations.
 

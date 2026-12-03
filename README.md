@@ -17,6 +17,7 @@ I am particularly interested in developing practical technological solutions, re
 - 🇧🇷 Based in Brazil.
 - 🎓 Postgraduate specialization.
 - 👮 Professional background in Civil Police.
+- 🔎 Professional experience in criminal investigations and investigative intelligence.
 - 💻 Interested in software engineering and technological development.
 - 🤖 Focused on Artificial Intelligence applied to Public Safety.
 - 🔬 Interested in scientific research, innovation, and data-driven investigations.
